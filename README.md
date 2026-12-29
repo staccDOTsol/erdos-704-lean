@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # erdos-704-lean
 
 Zero-import Lean 4.37.1 formalization of the cube-colouring upper bound for Erdos Problem #704 (the higher-dimensional Hadwiger-Nelson chromatic number $\chi(G_n)$ of the unit distance graph on $\mathbb{R}^n$).
