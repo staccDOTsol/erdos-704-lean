@@ -8,7 +8,7 @@ For every $n \ge 1$, the explicit $(\lfloor\sqrt{n}\rfloor + 2)^n$-colouring usi
 
 $$\chi(G_n) \le (\lfloor\sqrt{n}\rfloor + 2)^n \le (2 + \sqrt{n})^n.$$
 
-This formalizes the textbook cube-colouring bound (`erdos_704.variants.cube_colouring` in `FormalConjectures/ErdosProblems/704.lean`). The asymptotic existence of $\lim_{n \to \infty} \chi(G_n)^{1/n}$ remains open.
+This is an independent zero-import core Lean `4.37.1` (`ArchField`) formalization of the textbook cube-colouring bound (`erdos_704.variants.cube_colouring` in `FormalConjectures/ErdosProblems/704.lean`). Prior art: `google-deepmind/formal-conjectures#8620` (`OPEN`, `l4rp7`, `2026-11-28`) already formalized `erdos_704.variants.cube_colouring` in Mathlib. The asymptotic existence of $\lim_{n \to \infty} \chi(G_n)^{1/n}$ remains open.
 
 ## Formalized Theorems (`Erdos704CubeColoring.lean`)
 
